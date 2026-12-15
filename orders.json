@@ -1,0 +1,47 @@
+{
+  "RL481528024464": {
+    "status": "Warten auf Zahlung",
+    "statusClass": "pending",
+    "sender": "Martin Hansen, Kirschmatt 11, 79576 Weil am Rhein, Deutschland",
+    "receiver": "Thomas Pietsch, Am Gänseanger 13, 04288 Leipzig, Deutschland",
+    "price": "3.600,00 €",
+    "description": "Hersteller: Simson<br>Typ: S 51 Comfort<br>Fahrgestelnummer: 5268484<br>Erstzulassung: 09/1983<br>KM laut Vorbesitzer: 226 km<br>Leistung: 3 kW (4 PS)<br>Hubraum: 50 cm³<br>Farbe: Silber<br><br>Das Motorrad ist voll funktionsfähig, kein Umfaller oder Unfall.<br>Alle Papiere und Schlüssel sind im Lieferumfang enthalten.",
+    "address": "Thomas Pietsch<br>Am Gänseanger 13<br>04288 Leipzig<br>Deutschland<br>Telefon: +49 176 94950032",
+    "documents": [
+      {
+        "name": "Lieferschein",
+        "url": "docs/Lieferschein.pdf"
+      },
+      {
+        "name": "Kaufvertrag",
+        "url": "docs/Kaufvertrag.pdf"
+      },
+      {
+        "name": "Rechnung",
+        "url": "docs/Rechnung.pdf"
+      },
+      {
+        "name": "AGB",
+        "url": "docs/AGB.pdf"
+      }
+    ],
+    "orderDate": "15.12.2026",
+    "deliveryDate": "18.12.2026",
+    "pickup": {
+      "street": "",
+      "postal_code": "",
+      "city": "",
+      "country": "",
+      "lat": "",
+      "lng": ""
+    },
+    "delivery": {
+      "street": "",
+      "postal_code": "",
+      "city": "",
+      "country": "",
+      "lat": "",
+      "lng": ""
+    }
+  }
+}
